@@ -1,0 +1,5 @@
+Life in engineering can seem like a trick sometimes. It’s full of complex ideas and problems that appear to have simple solutions, but often don't. Engineers spend a lot of time building things based on calculations and models – these are like illusions because they aren’t always perfectly accurate reflections of reality. 
+
+For example, a bridge might look strong and stable in its design drawings, but unexpected forces from wind or traffic can make it behave differently than predicted. Similarly, computer programs seem flawless until a tiny error causes a major crash. 
+
+Engineers constantly learn and adjust their ideas as they encounter new information and challenges. This means that what seems solid and true one day might need to be changed the next. So, in many ways, engineering is about recognizing that our understanding of the world – and even our designs – can be an illusion until proven otherwise through testing and experience.

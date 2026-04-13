@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "AxrYO7Swc/8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIWritingPipeline\\AIWritingPipeline\\AIWritingPipeline.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\const\\.nuget\\packages\\llmtornado\\3.8.54\\llmtornado.3.8.54.nupkg.sha512",
+    "C:\\Users\\const\\.nuget\\packages\\llmtornado.agents\\1.0.50\\llmtornado.agents.1.0.50.nupkg.sha512",
+    "C:\\Users\\const\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,202 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "LlmTornado/3.8.54": {
+        "type": "package",
+        "dependencies": {
+          "Newtonsoft.Json": "13.0.3"
+        },
+        "compile": {
+          "lib/net8.0/LlmTornado.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/LlmTornado.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "LlmTornado.Agents/1.0.50": {
+        "type": "package",
+        "dependencies": {
+          "LlmTornado": "3.8.54"
+        },
+        "compile": {
+          "lib/net8.0/LlmTornado.Agents.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/LlmTornado.Agents.dll": {}
+        }
+      },
+      "Newtonsoft.Json/13.0.3": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LlmTornado/3.8.54": {
+      "sha512": "erBb/Bsfi5vDYg1AV1LXpTz46ya8kdaodet6seOymuX1UtJ18DVLlJSFHkh2+Xj+6qhB8sLNce74S5Fimf/B6Q==",
+      "type": "package",
+      "path": "llmtornado/3.8.54",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net10.0/LlmTornado.dll",
+        "lib/net10.0/LlmTornado.xml",
+        "lib/net462/LlmTornado.dll",
+        "lib/net462/LlmTornado.xml",
+        "lib/net8.0/LlmTornado.dll",
+        "lib/net8.0/LlmTornado.xml",
+        "lib/netstandard2.0/LlmTornado.dll",
+        "lib/netstandard2.0/LlmTornado.xml",
+        "llmtornado.3.8.54.nupkg.sha512",
+        "llmtornado.nuspec",
+        "nuget_logo.jpg"
+      ]
+    },
+    "LlmTornado.Agents/1.0.50": {
+      "sha512": "ZAIjHVzwfcuAWL6CTbUvw/9HC97PJ1TrGuCm4mamPsoKD3WfX5Vg71S7VAH9xfikXADG+2dX2X2bMwT1rYZk4g==",
+      "type": "package",
+      "path": "llmtornado.agents/1.0.50",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net10.0/LlmTornado.Agents.dll",
+        "lib/net8.0/LlmTornado.Agents.dll",
+        "lib/netstandard2.0/LlmTornado.Agents.dll",
+        "llmtornado.agents.1.0.50.nupkg.sha512",
+        "llmtornado.agents.nuspec",
+        "nuget_logo.jpg"
+      ]
+    },
+    "Newtonsoft.Json/13.0.3": {
+      "sha512": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+      "type": "package",
+      "path": "newtonsoft.json/13.0.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "lib/net20/Newtonsoft.Json.dll",
+        "lib/net20/Newtonsoft.Json.xml",
+        "lib/net35/Newtonsoft.Json.dll",
+        "lib/net35/Newtonsoft.Json.xml",
+        "lib/net40/Newtonsoft.Json.dll",
+        "lib/net40/Newtonsoft.Json.xml",
+        "lib/net45/Newtonsoft.Json.dll",
+        "lib/net45/Newtonsoft.Json.xml",
+        "lib/net6.0/Newtonsoft.Json.dll",
+        "lib/net6.0/Newtonsoft.Json.xml",
+        "lib/netstandard1.0/Newtonsoft.Json.dll",
+        "lib/netstandard1.0/Newtonsoft.Json.xml",
+        "lib/netstandard1.3/Newtonsoft.Json.dll",
+        "lib/netstandard1.3/Newtonsoft.Json.xml",
+        "lib/netstandard2.0/Newtonsoft.Json.dll",
+        "lib/netstandard2.0/Newtonsoft.Json.xml",
+        "newtonsoft.json.13.0.3.nupkg.sha512",
+        "newtonsoft.json.nuspec",
+        "packageIcon.png"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "LlmTornado >= 3.8.54",
+      "LlmTornado.Agents >= 1.0.50"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\const\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIWritingPipeline\\AIWritingPipeline\\AIWritingPipeline.csproj",
+      "projectName": "AIWritingPipeline",
+      "projectPath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIWritingPipeline\\AIWritingPipeline\\AIWritingPipeline.csproj",
+      "packagesPath": "C:\\Users\\const\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIWritingPipeline\\AIWritingPipeline\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\const\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.100"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "dependencies": {
+          "LlmTornado": {
+            "target": "Package",
+            "version": "[3.8.54, )"
+          },
+          "LlmTornado.Agents": {
+            "target": "Package",
+            "version": "[1.0.50, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

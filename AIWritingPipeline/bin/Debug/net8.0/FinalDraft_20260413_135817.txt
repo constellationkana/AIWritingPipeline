@@ -1,0 +1,7 @@
+Calculus is a way of looking at math that deals with change. It’s used in many different fields like physics, engineering, and economics.
+
+At its heart, calculus helps us understand things that are constantly changing – things like speed, temperature, or population growth. Instead of just looking at numbers as they are at one point in time, calculus lets us examine how those numbers change over time.
+
+There are two main ideas in calculus: derivatives and integrals. Derivatives tell us the *rate* of change of something. For example, if you’re driving a car, the derivative of your distance traveled would be your speed. Integrals, on the other hand, let us find the *total amount* of something when we know how it's changing. Think about calculating the area under a curve – that’s what an integral does.
+
+Calculus builds upon algebra and geometry, but it introduces new concepts and ways of thinking. It can seem tricky at first, but with practice, you’ll start to see how powerful and useful it is!
